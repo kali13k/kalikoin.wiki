@@ -53,4 +53,4 @@ Si intende così agevolare l’aggregazione della popolazione, in particolare de
 •	· La Fattoria Sociale è un centro di cultura, che intende offrire servizi e promozione culturale gratuita alla comunità locale. 
 La Fattoria sociale oltre che essere meta di scolaresche per attività didattiche, organizza cicli di seminari o singoli incontri di studio, spesso operando in collaborazione con istituzioni accademiche, centri di ricerca ed amministrazioni pubbliche, caratterizzate da obiettivi culturali e interessi tematici affini a quelli dei progetti della  Fattoria Sociale.
 Insieme agli altri attori economici e culturali della zona si possono sviluppare progetti per coordinare un’offerta integrata dei servizi eco-turistici e culturali del territorio secondo un’ottica di sviluppo locale sostenibile, migliorando l’attrattività turistica e il capitale culturale del territorio.
-futura collaborazione di INVISIONTECH LTD per offrire servizi completi di informatica e multi brand
+ 
